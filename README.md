@@ -39,5 +39,7 @@ An interactive business intelligence dashboard built in **Tableau Public** analy
 * **Analytical Skills:** Exploratory Data Analysis (EDA), profitability & discount correlation analysis, executive dashboard layout design
 
 ## Tools & Skills Demonstrated
-* **Data Visualization & BI:** Tableau Public (Dual-axis charts, KPI cards, geographic mapping, interactive cross-filtering, dynamic category/sub-category filters).
-* **Analytical Skills:** Exploratory Data Analysis (EDA), profitability & discount correlation analysis, executive dashboard layout design.
+* **SQL (SQLite / DBeaver):** Data quality checks (`NULL` detection), filtering, grouping, and metric aggregation
+* **Excel:** Structured summary tables, margin and discount calculations, data validation
+* **Data Visualization & BI (Tableau Public):** Dual-axis charts, KPI cards, geographic mapping, interactive cross-filtering, dynamic category and sub-category filters
+* **Analytical Skills:** Exploratory Data Analysis (EDA), profitability vs. discount correlation analysis, executive dashboard layout design
