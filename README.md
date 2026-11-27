@@ -28,6 +28,15 @@ An interactive business intelligence dashboard built in **Tableau Public** analy
 2. **Bundle High-Margin Items:** Pair furniture orders with profitable *Technology* or *Office Supplies* items (*Phones*, *Copiers*, *Accessories*) to protect overall order profitability.
 
 ---
+## Repository Structure
+* `Dashboard.png` — Final Tableau Public dashboard preview
+* `Script_Global_Superstore.sql` — SQL queries for data exploration, profitability, and discount checks
+* `Global_Superstore_Analysis.xlsx` — Excel workbook used for data inspection and preparation
+
+## Tools & Skills Demonstrated
+* **Data Visualization & BI:** Tableau Public (Dual-axis charts, KPI cards, geographic mapping, interactive cross-filtering, dynamic category/sub-category filters)
+* **SQL & Excel:** Data querying, metric verification, discount/margin checks, and data preparation
+* **Analytical Skills:** Exploratory Data Analysis (EDA), profitability & discount correlation analysis, executive dashboard layout design
 
 ## Tools & Skills Demonstrated
 * **Data Visualization & BI:** Tableau Public (Dual-axis charts, KPI cards, geographic mapping, interactive cross-filtering, dynamic category/sub-category filters).
