@@ -1,12 +1,11 @@
-<img width="1834" height="743" alt="image" src="https://github.com/user-attachments/assets/7cf5e627-5a67-4a6f-80e6-b53f6fc9021b" /># Global Superstore: Sales Performance & Margin Leakage Analysis (2011–2014)
+Global Superstore: Sales Performance & Margin Leakage Analysis (2011–2014)
 
 ## Project Overview
 An interactive business intelligence dashboard built in **Tableau Public** analyzing four years of retail transaction data (2011–2014) across global markets. The primary goal of this project is to evaluate overall revenue growth, track regional sales performance, and identify product sub-categories driving margin erosion.
 
 🔗 **[View Interactive Dashboard on Tableau Public](https://public.tableau.com/shared/KFDTW6MTW?:display_count=n&:origin=viz_share_link)**
 
-![Global Superstore Dashboard](Dashboard.png)
-
+![Dashboard Preview](Dashboard.png)
 ---
 
 ## Key Business Metrics (2011–2014)
